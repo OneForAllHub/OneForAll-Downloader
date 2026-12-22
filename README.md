@@ -52,8 +52,9 @@ OneForAll Downloader is a free, open-source, Persian-first video downloader buil
 | ![Progress](docs/screenshots/progress-fa.png) | ![Finished](docs/screenshots/finished-fa.png) | ![Settings](docs/screenshots/settings-fa.png) |
 
 ### Download & install
-- **Android (APK):** see the [Releases](https://github.com/OneForAllHub/OneForAll-Downloader/releases) page. Requires Android 8.0+ (arm64-v8a / x86_64).
-- **Windows / Linux:** build from source (below) or download the portable build from Releases when available.
+- **Android (APK):** [OneForAll-Downloader-1.0.0.apk](https://github.com/OneForAllHub/OneForAll-Downloader/releases/download/v1.0.0/OneForAll-Downloader-1.0.0.apk) · [all releases](https://github.com/OneForAllHub/OneForAll-Downloader/releases). Requires Android 8.0+ (arm64-v8a / x86_64).
+- **Windows x64 (portable):** [OneForAll-Downloader-1.0.0-windows-x64-portable.zip](https://github.com/OneForAllHub/OneForAll-Downloader/releases/download/v1.0.0/OneForAll-Downloader-1.0.0-windows-x64-portable.zip) — unzip and run `OneForAll Downloader.exe` (bundled runtime, no Java install needed). Installer: [OneForAll-Downloader-1.0.0-windows-x64.msi](https://github.com/OneForAllHub/OneForAll-Downloader/releases/download/v1.0.0/OneForAll-Downloader-1.0.0-windows-x64.msi).
+- **Linux x64 (portable):** [OneForAll-Downloader-1.0.0-linux-x64.tar.gz](https://github.com/OneForAllHub/OneForAll-Downloader/releases/download/v1.0.0/OneForAll-Downloader-1.0.0-linux-x64.tar.gz) — extract, `chmod +x "OneForAll Downloader"`, then run `./"OneForAll Downloader"` (bundled Linux JRE 17; built and packaged on Windows, not runtime-tested on Linux yet — please report issues).
 - **Build from source** (JDK 17 + Android SDK for the Android app):
   ```bash
   ./gradlew :androidApp:assembleDebug        # APK → androidApp/build/outputs/apk/debug/
@@ -93,8 +94,9 @@ This app is free and open source. If it helps you:
 - **موارد بیشتر** — دانلود فقط با وای‌فای، حداکثر دانلود همزمان، کیفیت پیش‌فرض، پروکسی اختیاری برای yt-dlp، دریافت لینک از طریق Share در اندروید.
 
 ### دانلود و نصب
-- **اندروید (APK):** از بخش [Releases](https://github.com/OneForAllHub/OneForAll-Downloader/releases). نیازمند اندروید ۸ به بالا (arm64-v8a / x86_64).
-- **ویندوز / لینوکس:** ساخت از سورس (پایین) یا نسخهٔ پرتابل از Releases.
+- **اندروید (APK):** [OneForAll-Downloader-1.0.0.apk](https://github.com/OneForAllHub/OneForAll-Downloader/releases/download/v1.0.0/OneForAll-Downloader-1.0.0.apk) · [همهٔ نسخه‌ها](https://github.com/OneForAllHub/OneForAll-Downloader/releases). نیازمند اندروید ۸ به بالا (arm64-v8a / x86_64).
+- **ویندوز x64 (پرتابل):** [OneForAll-Downloader-1.0.0-windows-x64-portable.zip](https://github.com/OneForAllHub/OneForAll-Downloader/releases/download/v1.0.0/OneForAll-Downloader-1.0.0-windows-x64-portable.zip) — از حالت فشرده خارج کنید و `OneForAll Downloader.exe` را اجرا کنید (رانتایم همراه است و به نصب جاوا نیاز ندارد). نصب‌کننده: [OneForAll-Downloader-1.0.0-windows-x64.msi](https://github.com/OneForAllHub/OneForAll-Downloader/releases/download/v1.0.0/OneForAll-Downloader-1.0.0-windows-x64.msi).
+- **لینوکس x64 (پرتابل):** [OneForAll-Downloader-1.0.0-linux-x64.tar.gz](https://github.com/OneForAllHub/OneForAll-Downloader/releases/download/v1.0.0/OneForAll-Downloader-1.0.0-linux-x64.tar.gz) — استخراج کنید، `chmod +x "OneForAll Downloader"` بزنید و `./"OneForAll Downloader"` را اجرا کنید (JRE 17 لینوکس همراه است؛ بسته‌بندی روی ویندوز انجام شده و هنوز روی لینوکس اجرا/تست نشده است — لطفاً مشکلات را گزارش دهید).
 - **ساخت از سورس** (JDK 17 و Android SDK برای نسخهٔ اندروید):
   ```bash
   ./gradlew :androidApp:assembleDebug        # APK → androidApp/build/outputs/apk/debug/
