@@ -42,9 +42,18 @@ android {
         }
     }
 
+    signingConfigs {
+        // Open-source release signed with the standard debug key so builds are installable
+        // without shipping a private keystore.
+        create("release") {
+            initWith(getByName("debug"))
+        }
+    }
+
     buildTypes {
         getByName("release") {
             isMinifyEnabled = false
+            signingConfig = signingConfigs.getByName("release")
         }
     }
 
