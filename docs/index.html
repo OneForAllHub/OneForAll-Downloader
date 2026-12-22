@@ -3,422 +3,715 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>OneForAll Downloader — دانلود ویدیو از هر سایتی | اندروید، ویندوز، لینوکس</title>
-  <meta name="description" content="OneForAll Downloader؛ دانلودر ویدیوی رایگان و متن‌باز برای اندروید، ویندوز و لینوکس. دانلود ویدیو از یوتیوب، اینستاگرام، توییتر/X، دیلی‌موشن، ساندکلاد، آپارات و هر سایتی که ویدیو دارد — با نمایش همهٔ کیفیت‌ها، حجم دقیق، دانلود HLS، توقف و ادامه و گاوصندوق رمزدار." />
-  <meta name="keywords" content="OneForAll Downloader, دانلودر ویدیو, دانلود ویدیو از هر سایت, دانلود یوتیوب, دانلود از اینستاگرام, دانلود توییتر, دانلود دیلی‌موشن, دانلود ساندکلاد, دانلود آپارات, دانلود HLS, yt-dlp, video downloader, YouTube downloader, Instagram video downloader, Twitter video downloader, Dailymotion downloader, SoundCloud downloader, Aparat downloader, Android video downloader, Windows video downloader, Linux video downloader, open source downloader, Kotlin Multiplatform, Compose Multiplatform, دانلودر متن‌باز, دانلودر اندروید, دانلودر ویندوز, دانلودر لینوکس" />
+  <title>OneForAll Downloader | دانلود ویدیو از هر سایتی که ویدیو دارد</title>
+  <meta name="description" content="دانلودر رایگان و متن‌باز OneForAll Downloader برای اندروید، ویندوز و لینوکس؛ دانلود ویدیو از یوتیوب، اینستاگرام، آپارات و هر سایتی که ویدیو دارد، با نمایش همهٔ کیفیت‌ها و حجم." />
+  <meta name="keywords" content="OneForAll Downloader, دانلودر ویدیو, دانلود ویدیو از هر سایت, دانلود ویدیو یوتیوب, دانلود از اینستاگرام, دانلود از توییتر, دانلود از X, دانلود از دیلی‌موشن, دانلود از ساندکلاد, دانلود از آپارات, دانلود از Archive.org, دانلود HLS, m3u8, yt-dlp, دانلودر اندروید, دانلودر ویندوز, دانلودر لینوکس, دانلودر متن‌باز, video downloader, YouTube downloader, Instagram downloader, HLS downloader, Aparat downloader" />
   <meta name="author" content="OneForAllHub" />
-  <meta name="robots" content="index, follow, max-image-preview:large" />
-  <meta name="theme-color" content="#067EFF" />
-  <link rel="canonical" href="https://oneforallhub.github.io/OneForAll-Downloader/" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23067EFF'/%3E%3Cpath d='M32 14v24m0 0l-10-10m10 10l10-10M16 48h32' stroke='white' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#06142e" />
+  <meta name="color-scheme" content="light" />
+  <meta name="application-name" content="OneForAll Downloader" />
+  <meta name="apple-mobile-web-app-title" content="OneForAll" />
+  <meta name="format-detection" content="telephone=no" />
 
-  <!-- Open Graph -->
+  <link rel="canonical" href="https://oneforallhub.github.io/OneForAll-Downloader/" />
+  <link rel="alternate" hreflang="fa" href="https://oneforallhub.github.io/OneForAll-Downloader/" />
+  <link rel="alternate" hreflang="en" href="https://oneforallhub.github.io/OneForAll-Downloader/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://oneforallhub.github.io/OneForAll-Downloader/en/" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="OneForAll Downloader" />
-  <meta property="og:title" content="OneForAll Downloader — دانلود ویدیو از هر سایتی (اندروید، ویندوز، لینوکس)" />
-  <meta property="og:description" content="دانلودر ویدیوی رایگان و متن‌باز با نمایش همهٔ کیفیت‌ها و حجم‌ها، پشتیبانی از یوتیوب، اینستاگرام، توییتر/X، دیلی‌موشن، ساندکلاد، آپارات و هر سایت ویدیودار؛ دانلود HLS، توقف و ادامه، گاوصندوق رمزدار." />
+  <meta property="og:title" content="OneForAll Downloader — دانلود ویدیو از هر سایتی که ویدیو دارد" />
+  <meta property="og:description" content="دانلودر رایگان و متن‌باز برای اندروید، ویندوز و لینوکس: همهٔ کیفیت‌ها با حجم، موتور yt-dlp، دانلود HLS با توقف و ادامه، FFmpeg و گاوصندوق رمزدار." />
   <meta property="og:url" content="https://oneforallhub.github.io/OneForAll-Downloader/" />
-  <meta property="og:image" content="https://oneforallhub.github.io/OneForAll-Downloader/screenshots/picker-fa.png" />
+  <meta property="og:image" content="https://oneforallhub.github.io/OneForAll-Downloader/og-image.png" />
+  <meta property="og:image:secure_url" content="https://oneforallhub.github.io/OneForAll-Downloader/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="OneForAll Downloader — دانلود ویدیو از هر سایتی که ویدیو دارد (اندروید، ویندوز، لینوکس)" />
   <meta property="og:locale" content="fa_IR" />
   <meta property="og:locale:alternate" content="en_US" />
+
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="OneForAll Downloader — video downloader for Android, Windows & Linux" />
-  <meta name="twitter:description" content="Free & open-source downloader: every quality listed with size, yt-dlp + sniffer, HLS/HTTP downloads with pause & resume, PIN-protected vault." />
-  <meta name="twitter:image" content="https://oneforallhub.github.io/OneForAll-Downloader/screenshots/picker-fa.png" />
+  <meta name="twitter:title" content="OneForAll Downloader — دانلود ویدیو از هر سایتی که ویدیو دارد" />
+  <meta name="twitter:description" content="دانلودر رایگان و متن‌باز برای اندروید، ویندوز و لینوکس؛ همهٔ کیفیت‌ها با حجم، HLS، FFmpeg، گاوصندوق رمزدار." />
+  <meta name="twitter:image" content="https://oneforallhub.github.io/OneForAll-Downloader/og-image.png" />
+  <meta name="twitter:image:alt" content="OneForAll Downloader — all-in-one video downloader for Android, Windows and Linux" />
+
+  <link rel="preload" href="fonts/vazirmatn-regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/vazirmatn-black.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" as="image" href="screenshots/picker-fa.png" />
+  <link rel="stylesheet" href="assets/site.css" />
+  <script>document.documentElement.classList.add('js');</script>
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "OneForAll Downloader",
-    "alternateName": ["OneForAllDownloader", "دانلودر OneForAll"],
-    "url": "https://oneforallhub.github.io/OneForAll-Downloader/",
-    "downloadUrl": "https://github.com/OneForAllHub/OneForAll-Downloader/releases",
-    "codeRepository": "https://github.com/OneForAllHub/OneForAll-Downloader",
-    "description": "Free and open-source video downloader for Android, Windows and Linux. Download videos from any site that has video: YouTube, Instagram, Twitter/X, Dailymotion, SoundCloud, Aparat and ordinary web pages. Lists every video and audio quality with its size, supports HTTP/HLS downloads with pause & resume, yt-dlp engine, offline library and PIN-protected vault. فارسی: دانلودر ویدیوی رایگان و متن‌باز برای اندروید، ویندوز و لینوکس با پشتیبانی از هر سایت ویدیودار.",
-    "applicationCategory": "MultimediaApplication",
-    "operatingSystem": "Android 8.0+, Windows 10/11, Linux (x86_64)",
-    "softwareVersion": "1.0.0",
-    "inLanguage": ["fa", "en"],
-    "license": "https://opensource.org/licenses/MIT",
-    "isAccessibleForFree": true,
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-    "author": { "@type": "Organization", "name": "OneForAllHub", "url": "https://github.com/OneForAllHub" },
-    "sameAs": [
-      "https://github.com/OneForAllHub/OneForAll-Downloader",
-      "https://t.me/OneForAllHub",
-      "https://t.me/OneForAllHubBot"
-    ],
-    "screenshot": [
-      "https://oneforallhub.github.io/OneForAll-Downloader/screenshots/picker-fa.png",
-      "https://oneforallhub.github.io/OneForAll-Downloader/screenshots/home-fa.png",
-      "https://oneforallhub.github.io/OneForAll-Downloader/screenshots/finished-fa.png"
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
+    "@graph": [
       {
-        "@type": "Question",
-        "name": "آیا OneForAll Downloader از هر سایتی ویدیو دانلود می‌کند؟",
-        "acceptedAnswer": { "@type": "Answer", "text": "بله تا جایی که ویدیو در مرورگر قابل پخش باشد. برای بیش از ۱۸۰۰ سایت شناخته‌شده از موتور yt-dlp و برای بقیهٔ سایت‌ها از Sniffer وب‌ویو (اندروید) یا اسکنر HTML (دسکتاپ) استفاده می‌کند که فایل‌های MP4، WebM، HLS (m3u8) و DASH را پیدا می‌کند." }
+        "@type": "WebSite",
+        "@id": "https://oneforallhub.github.io/OneForAll-Downloader/#website",
+        "url": "https://oneforallhub.github.io/OneForAll-Downloader/",
+        "name": "OneForAll Downloader",
+        "description": "دانلودر رایگان و متن‌باز ویدیو برای اندروید، ویندوز و لینوکس",
+        "inLanguage": ["fa-IR", "en-US"],
+        "publisher": { "@id": "https://oneforallhub.github.io/OneForAll-Downloader/#organization" }
       },
       {
-        "@type": "Question",
-        "name": "آیا همهٔ کیفیت‌ها و حجم فایل‌ها نمایش داده می‌شوند؟",
-        "acceptedAnswer": { "@type": "Answer", "text": "بله؛ تمام فرمت‌های ویدیو و صدا با کدک، FPS، بیتریت و حجم فهرست می‌شوند. اگر سایت حجم را اعلام نکند، برنامه آن را از بیتریت × مدت یا با Probe واقعی فایل/پلی‌لیست HLS تخمین می‌زند و با علامت ~ نشان می‌دهد." }
+        "@type": "Organization",
+        "@id": "https://oneforallhub.github.io/OneForAll-Downloader/#organization",
+        "name": "OneForAllHub",
+        "url": "https://github.com/OneForAllHub",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://oneforallhub.github.io/OneForAll-Downloader/icon-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "sameAs": [
+          "https://github.com/OneForAllHub",
+          "https://github.com/OneForAllHub/OneForAll-Downloader",
+          "https://t.me/OneForAllHub",
+          "https://t.me/OneForAllHubBot"
+        ]
       },
       {
-        "@type": "Question",
-        "name": "آیا OneForAll Downloader رایگان است؟",
-        "acceptedAnswer": { "@type": "Answer", "text": "بله، رایگان و متن‌باز (مجوز MIT) است. با ستاره دادن در گیت‌هاب، عضویت در کانال تلگرام و معرفی به دوستان از توسعهٔ آن حمایت کنید." }
+        "@type": "SoftwareApplication",
+        "@id": "https://oneforallhub.github.io/OneForAll-Downloader/#app",
+        "name": "OneForAll Downloader",
+        "alternateName": ["OneForAll", "دانلودر OneForAll"],
+        "url": "https://oneforallhub.github.io/OneForAll-Downloader/",
+        "downloadUrl": "https://github.com/OneForAllHub/OneForAll-Downloader/releases/tag/v1.0.0",
+        "installUrl": "https://github.com/OneForAllHub/OneForAll-Downloader/releases/download/v1.0.0/OneForAll-Downloader-1.0.0.apk",
+        "codeRepository": "https://github.com/OneForAllHub/OneForAll-Downloader",
+        "description": "دانلودر ویدیوی رایگان و متن‌باز برای اندروید، ویندوز و لینوکس؛ دانلود ویدیو از یوتیوب، اینستاگرام، توییتر/X، دیلی‌موشن، ساندکلاد، آپارات، Archive.org و هر صفحهٔ ویدیودار با نمایش همهٔ کیفیت‌ها و حجم، دانلود HTTP/HLS، ادغام با FFmpeg و گاوصندوق رمزدار.",
+        "applicationCategory": "MultimediaApplication",
+        "applicationSubCategory": "Video downloader",
+        "operatingSystem": "Android 8.0+, Windows 10/11 x64, Linux x64",
+        "softwareVersion": "1.0.0",
+        "datePublished": "2026-12-22",
+        "inLanguage": ["fa", "en"],
+        "isAccessibleForFree": true,
+        "license": "https://opensource.org/licenses/MIT",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "author": { "@id": "https://oneforallhub.github.io/OneForAll-Downloader/#organization" },
+        "publisher": { "@id": "https://oneforallhub.github.io/OneForAll-Downloader/#organization" },
+        "featureList": [
+          "پشتیبانی از هر سایت ویدیودار با موتور yt-dlp و شناسایی خودکار رسانه",
+          "نمایش همهٔ کیفیت‌های ویدیو و صدا همراه با حجم واقعی یا تخمینی",
+          "دانلودر بومی HTTP و HLS با توقف و ادامه، قطعه‌های موازی و رمزگشایی AES-128",
+          "ادغام خودکار ویدیو و صدا با FFmpeg و تبدیل به MP3 یا M4A",
+          "گاوصندوق فایل خصوصی با رمز عددی و PBKDF2-HMAC-SHA256",
+          "مرورگر داخلی، کتابخانه، پخش آفلاین و خروجی به گالری در اندروید",
+          "رابط دو زبانهٔ فارسی راست‌به‌چپ و انگلیسی",
+          "به‌روزرسانی خودکار yt-dlp و ابزارها"
+        ],
+        "screenshot": [
+          "https://oneforallhub.github.io/OneForAll-Downloader/screenshots/picker-fa.png",
+          "https://oneforallhub.github.io/OneForAll-Downloader/screenshots/home-fa.png",
+          "https://oneforallhub.github.io/OneForAll-Downloader/screenshots/progress-fa.png",
+          "https://oneforallhub.github.io/OneForAll-Downloader/screenshots/finished-fa.png",
+          "https://oneforallhub.github.io/OneForAll-Downloader/screenshots/intro-fa.png",
+          "https://oneforallhub.github.io/OneForAll-Downloader/screenshots/settings-fa.png"
+        ],
+        "sameAs": [
+          "https://github.com/OneForAllHub/OneForAll-Downloader",
+          "https://t.me/OneForAllHub",
+          "https://t.me/OneForAllHubBot"
+        ]
       },
       {
-        "@type": "Question",
-        "name": "روی چه سیستم‌هایی اجرا می‌شود؟",
-        "acceptedAnswer": { "@type": "Answer", "text": "اندروید ۸ به بالا (arm64-v8a / x86_64)، ویندوز ۱۰/۱۱ و لینوکس x86_64. ساخته‌شده با Kotlin Multiplatform و Compose Multiplatform." }
-      },
-      {
-        "@type": "Question",
-        "name": "آیا از پخش‌کننده‌ها و DRM پشتیبانی می‌کند؟",
-        "acceptedAnswer": { "@type": "Answer", "text": "برنامه DRM را دور نمی‌زند و محتوای محافظت‌شده (مانند نتفلیکس یا اسپاتیفای) پشتیبانی نمی‌شود. همچنین محتوای خصوصی یا نیازمند لاگین که سایت به ربات‌ها نمی‌دهد ممکن است استخراج نشود." }
+        "@type": "FAQPage",
+        "@id": "https://oneforallhub.github.io/OneForAll-Downloader/#faq",
+        "inLanguage": "fa-IR",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "آیا OneForAll Downloader از هر سایتی ویدیو دانلود می‌کند؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "بله، تا جایی که ویدیو در مرورگر قابل پخش باشد. برای بیش از ۱۸۰۰ سایت شناخته‌شده مانند یوتیوب، اینستاگرام، توییتر/X، دیلی‌موشن، ساندکلاد، آپارات و Archive.org از موتور yt-dlp و برای بقیهٔ سایت‌ها از شناسایی خودکار MP4، WebM، HLS و DASH در مرورگر داخلی استفاده می‌کند. اگر استخراج خودکار ناموفق باشد، رسانه‌های شناسایی‌شده با دکمهٔ دانلود نمایش داده می‌شوند."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "آیا همهٔ کیفیت‌ها و حجم فایل‌ها نمایش داده می‌شوند؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "بله؛ همهٔ فرمت‌های ویدیو و صدا با کدک، نرخ فریم، بیتریت و حجم فهرست می‌شوند. اگر سایت حجم را اعلام نکند، برنامه آن را از بیتریت ضربدر مدت یا با Probe واقعی (درخواست Range و پلی‌لیست HLS) تخمین می‌زند و با علامت ~ نشان می‌دهد."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "تفاوت گزینهٔ «ویدیو + صدا» و «همراه با صدا» چیست؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "در یوتیوب و بعضی سایت‌ها کیفیت‌های بالا به‌صورت ویدیوی بی‌صدا ارائه می‌شوند. گزینه‌های «ویدیو + صدا» به‌صورت خودکار ویدیو را با بهترین صدای موجود و FFmpeg ادغام می‌کنند؛ گزینه‌های «همراه با صدا» فایل‌های تدریجی هستند که هم ویدیو و هم صدا را در یک فایل دارند."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "آیا OneForAll Downloader رایگان است و چطور از آن حمایت کنم؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "بله، برنامه کاملاً رایگان و متن‌باز با مجوز MIT است. می‌توانید در گیت‌هاب به مخزن OneForAllHub/OneForAll-Downloader ستاره بدهید، عضو کانال تلگرام t.me/OneForAllHub شوید، برنامه را به دوستانتان معرفی کنید یا از طریق ربات t.me/OneForAllHubBot گزارش و پیشنهاد بفرستید."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "OneForAll Downloader روی چه سیستم‌هایی اجرا می‌شود؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "اندروید ۸ به بالا (arm64-v8a و x86_64)، ویندوز ۱۰ و ۱۱ نسخهٔ x64 به‌صورت پرتابل ZIP یا نصب‌کنندهٔ MSI، و لینوکس x64 به‌صورت بستهٔ پرتابل همراه با JRE 17. نسخهٔ لینوکس روی ویندوز آماده شده و هنوز روی لینوکس اجرا و تست نشده است."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "فایل‌های دانلودشده کجا ذخیره می‌شوند؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "در اندروید در مسیر Android/data/video.ofah.downloader/files/OneForAll Downloader با امکان خروجی به گالری؛ در ویندوز در Downloads\\OneForAll Downloader و داده‌های برنامه در %APPDATA%\\OneForAll Downloader؛ در لینوکس در ~/Downloads/OneForAll Downloader و داده‌ها در ~/.config/oneforall-downloader. فایل‌های گاوصندوق در حافظهٔ خصوصی برنامه نگهداری می‌شوند."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "آیا برنامه DRM را دور می‌زند یا از نتفلیکس و اسپاتیفای دانلود می‌کند؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "خیر. OneForAll Downloader محتوای محافظت‌شده با DRM مانند نتفلیکس یا اسپاتیفای را پشتیبانی نمی‌کند و DRM را دور نمی‌زند. محتوای خصوصی یا نیازمند لاگین که سایت به ربات‌ها نمی‌دهد نیز ممکن است قابل استخراج نباشد. لطفاً فقط محتوایی را دانلود کنید که اجازهٔ ذخیرهٔ آن را دارید."
+            }
+          }
+        ]
       }
     ]
   }
   </script>
-
-  <style>
-    :root {
-      --blue: #067EFF; --blue-dark: #055BD4; --ink: #141518; --sub: #565C6E; --muted: #7D8EAF;
-      --lav: #EEF1FB; --line: #ECEEF3; --bg: #FFFFFF; --soft: #F7F8FC; --gold: #FFB300; --mint: #16A36A; --red: #FF3B30;
-      --radius: 18px; --shadow: 0 14px 40px rgba(20, 21, 24, .08);
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Vazirmatn", "Segoe UI", Tahoma, "Noto Sans Arabic", system-ui, sans-serif; line-height: 1.85; }
-    a { color: var(--blue); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
-    header.top { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
-    .top .wrap { display: flex; align-items: center; gap: 14px; height: 62px; }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; color: var(--ink); font-size: 17px; white-space: nowrap; }
-    .brand .logo { width: 34px; height: 34px; border-radius: 11px; background: var(--blue); display: grid; place-items: center; color: #fff; }
-    nav.links { display: flex; gap: 18px; margin-inline-start: auto; flex-wrap: wrap; font-size: 14px; }
-    nav.links a { color: var(--sub); font-weight: 600; }
-    nav.links a:hover { color: var(--blue); text-decoration: none; }
-    @media (max-width: 760px) { nav.links { display: none; } }
-
-    .hero { background: linear-gradient(180deg, #FFFFFF 0%, #F5F8FF 60%, #FFFFFF 100%); padding: 54px 0 36px; }
-    .hero .grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 34px; align-items: center; }
-    @media (max-width: 860px) { .hero .grid { grid-template-columns: 1fr; } }
-    .badge { display: inline-flex; align-items: center; gap: 8px; background: var(--lav); color: var(--blue); font-weight: 700; font-size: 13px; padding: 6px 14px; border-radius: 999px; }
-    h1 { font-size: clamp(28px, 4.4vw, 46px); line-height: 1.35; margin: 16px 0 10px; font-weight: 900; letter-spacing: -.3px; }
-    h1 .grad { background: linear-gradient(90deg, #067EFF, #5B8CFF); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .lead { color: var(--sub); font-size: 17px; max-width: 620px; margin: 0 0 22px; }
-    .cta { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
-    .btn { display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; padding: 12px 22px; font-weight: 800; font-size: 15px; transition: transform .12s ease, box-shadow .12s ease; border: 0; cursor: pointer; }
-    .btn:hover { text-decoration: none; transform: translateY(-1px); }
-    .btn.primary { background: linear-gradient(90deg, #067EFF, #2E8BFF); color: #fff; box-shadow: 0 10px 24px rgba(6,126,255,.32); }
-    .btn.ghost { background: var(--lav); color: var(--blue); }
-    .btn.dark { background: #141518; color: #fff; }
-    .btn.gold { background: linear-gradient(90deg, #FFB300, #FF8A00); color: #2A1B00; box-shadow: 0 10px 24px rgba(255,160,0,.28); }
-    .pills { display: flex; flex-wrap: wrap; gap: 8px; color: var(--sub); font-size: 13px; }
-    .pill { background: var(--soft); border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; }
-    .phones { display: flex; justify-content: center; align-items: flex-end; gap: 14px; }
-    .phone { width: 200px; border-radius: 26px; box-shadow: var(--shadow); border: 6px solid #141518; background: #141518; overflow: hidden; }
-    .phone img { width: 100%; display: block; }
-    .phone.small { width: 168px; }
-    @media (max-width: 520px) { .phone { width: 46vw; } .phone.small { display: none; } }
-
-    section { padding: 46px 0; }
-    section.alt { background: var(--soft); }
-    h2 { font-size: clamp(22px, 3vw, 30px); font-weight: 900; margin: 0 0 6px; }
-    .sub { color: var(--sub); margin: 0 0 26px; max-width: 720px; }
-    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    @media (max-width: 920px) { .cards { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 600px) { .cards { grid-template-columns: 1fr; } }
-    .card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; box-shadow: 0 6px 22px rgba(20,21,24,.04); }
-    .card .ic { width: 42px; height: 42px; border-radius: 13px; background: var(--lav); color: var(--blue); display: grid; place-items: center; font-size: 20px; margin-bottom: 10px; }
-    .card h3 { margin: 0 0 4px; font-size: 16.5px; }
-    .card p { margin: 0; color: var(--sub); font-size: 14px; }
-
-    .shots { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
-    .shots figure { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 8px; box-shadow: 0 6px 18px rgba(20,21,24,.04); }
-    .shots img { width: 100%; display: block; border-radius: 10px; }
-    .shots figcaption { text-align: center; font-size: 12px; color: var(--muted); padding-top: 4px; }
-    @media (max-width: 980px) { .shots { grid-template-columns: repeat(3, 1fr); } }
-    @media (max-width: 560px) { .shots { grid-template-columns: repeat(2, 1fr); } }
-
-    .support { background: linear-gradient(135deg, #EEF1FB 0%, #E4ECFF 100%); border: 1px solid #DAE4FF; border-radius: 24px; padding: 30px; display: grid; grid-template-columns: 1.2fr .8fr; gap: 22px; align-items: center; }
-    @media (max-width: 800px) { .support { grid-template-columns: 1fr; } }
-    .support h2 { margin-bottom: 8px; }
-    .support p { color: var(--sub); margin: 0 0 18px; }
-    .support .actions { display: flex; flex-wrap: wrap; gap: 10px; }
-    .stat { display: flex; gap: 10px; align-items: center; font-weight: 700; color: var(--ink); background: rgba(255,255,255,.7); border: 1px solid #fff; border-radius: 14px; padding: 12px 14px; margin-bottom: 8px; font-size: 14px; }
-    .stat span.k { color: var(--blue); }
-
-    .platforms { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    @media (max-width: 820px) { .platforms { grid-template-columns: 1fr; } }
-    .platform { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
-    .platform h3 { margin: 0 0 6px; font-size: 18px; }
-    .platform p { color: var(--sub); font-size: 14px; margin: 0 0 12px; }
-    .platform code { background: var(--soft); border: 1px solid var(--line); padding: 2px 6px; border-radius: 6px; font-size: 12.5px; direction: ltr; display: inline-block; }
-
-    details.faq { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; margin-bottom: 10px; }
-    details.faq summary { cursor: pointer; font-weight: 700; list-style: none; }
-    details.faq summary::-webkit-details-marker { display: none; }
-    details.faq summary::before { content: "+"; color: var(--blue); font-weight: 900; margin-inline-end: 8px; }
-    details.faq[open] summary::before { content: "−"; }
-    details.faq p { color: var(--sub); margin: 10px 0 0; font-size: 14.5px; }
-
-    .en { direction: ltr; text-align: left; }
-    .en h2, .en h3 { direction: ltr; }
-    .en ol, .en ul { padding-left: 22px; }
-    footer { border-top: 1px solid var(--line); padding: 26px 0 36px; color: var(--muted); font-size: 13px; }
-    footer .row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; }
-    footer a { color: var(--sub); font-weight: 600; }
-  </style>
 </head>
 <body>
+  <a class="skip-link" href="#main">پرش به محتوای اصلی</a>
 
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#top">
-      <span class="logo" aria-hidden="true">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </span>
-      OneForAll Downloader
-    </a>
-    <nav class="links" aria-label="ناوبری">
-      <a href="#features">ویژگی‌ها</a>
-      <a href="#screenshots">تصاویر</a>
-      <a href="#download">دانلود</a>
-      <a href="#support">حمایت از پروژه</a>
-      <a href="#faq">سؤالات</a>
-      <a href="#english" lang="en" dir="ltr">English</a>
-      <a href="https://github.com/OneForAllHub/OneForAll-Downloader" rel="noopener">GitHub ★</a>
-    </nav>
-  </div>
-</header>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="OneForAll Downloader — صفحهٔ اصلی">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="brand-text"><strong>OneForAll</strong><span>DOWNLOADER</span></span>
+      </a>
 
-<main id="top">
-  <section class="hero">
-    <div class="wrap grid">
-      <div>
-        <span class="badge">رایگان و متن‌باز • اندروید، ویندوز و لینوکس</span>
-        <h1>دانلود ویدیو از <span class="grad">هر سایتی</span> که ویدیو دارد</h1>
-        <p class="lead">
-          <strong>OneForAll Downloader</strong> یک دانلودر همه‌کارهٔ ویدیو برای اندروید، ویندوز و لینوکس است:
-          مرورگر داخلی با شناسایی خودکار ویدیو، نمایش <strong>همهٔ کیفیت‌ها و حجم‌ها</strong>، دانلود HTTP و HLS با توقف و ادامه،
-          موتور yt-dlp برای یوتیوب و صدها سایت معروف، کتابخانه و پخش آفلاین و گاوصندوق رمزدار.
-        </p>
-        <div class="cta">
-          <a class="btn primary" href="https://github.com/OneForAllHub/OneForAll-Downloader/releases/latest" rel="noopener">⬇ دانلود APK اندروید</a>
-          <a class="btn gold" href="https://github.com/OneForAllHub/OneForAll-Downloader/stargazers" rel="noopener">⭐ ستاره در گیت‌هاب</a>
-          <a class="btn ghost" href="https://t.me/OneForAllHub" rel="noopener">کانال تلگرام</a>
-        </div>
-        <div class="pills">
-          <span class="pill">یوتیوب</span>
-          <span class="pill">اینستاگرام</span>
-          <span class="pill">توییتر / X</span>
-          <span class="pill">دیلی‌موشن</span>
-          <span class="pill">ساندکلاد</span>
-          <span class="pill">آپارات</span>
-          <span class="pill">Archive.org</span>
-          <span class="pill">HLS / m3u8</span>
-          <span class="pill">هر صفحهٔ ویدیودار</span>
-        </div>
-      </div>
-      <div class="phones">
-        <div class="phone small"><img src="screenshots/home-fa.png" width="720" height="1280" alt="صفحهٔ اصلی OneForAll Downloader" loading="lazy" /></div>
-        <div class="phone"><img src="screenshots/picker-fa.png" width="720" height="1280" alt="انتخاب کیفیت ویدیو در OneForAll Downloader — همهٔ ۴۲ کیفیت با حجم" loading="eager" /></div>
+      <nav class="nav" id="primary-nav" aria-label="ناوبری اصلی">
+        <a href="#features">ویژگی‌ها</a>
+        <a href="#how">روش کار</a>
+        <a href="#sites">سایت‌ها</a>
+        <a href="#screenshots">تصاویر</a>
+        <a href="#download">دانلود</a>
+        <a href="#faq">سؤالات</a>
+        <a href="#support">حمایت</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="lang-switch" href="en/" hreflang="en" lang="en" title="English version">EN</a>
+        <a class="btn btn-gold btn-sm" href="https://github.com/OneForAllHub/OneForAll-Downloader/stargazers" target="_blank" rel="noopener">⭐ ستاره</a>
+        <button class="menu-toggle" type="button" aria-label="باز کردن منو" aria-controls="primary-nav" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
       </div>
     </div>
-  </section>
+  </header>
 
-  <section id="features">
-    <div class="wrap">
-      <h2>چرا OneForAll Downloader؟</h2>
-      <p class="sub">یکجای همهٔ چیزهایی که برای دانلود ویدیو از وب لازم دارید — بدون تبلیغات، بدون ثبت‌نام و کاملاً متن‌باز.</p>
-      <div class="cards">
-        <article class="card">
-          <div class="ic">🌐</div>
-          <h3>پشتیبانی از هر سایت ویدیودار</h3>
-          <p>موتور yt-dlp برای بیش از ۱۸۰۰ سایت معروف و شناسایی خودکار MP4، WebM، HLS (m3u8) و DASH در سایر صفحات وب؛ اگر استخراج ناموفق باشد، رسانه‌های شناسایی‌شده با دکمهٔ دانلود نمایش داده می‌شوند.</p>
-        </article>
-        <article class="card">
-          <div class="ic">🎚️</div>
-          <h3>نمایش همهٔ کیفیت‌ها و حجم‌ها</h3>
-          <p>تمام گزینه‌های ویدیو و صدا با کدک، نرخ فریم، بیتریت و حجم فهرست می‌شوند. اگر سایت حجم را اعلام نکند، برنامه آن را از بیتریت × مدت یا با Probe واقعی فایل/HLS تخمین می‌زند (با علامت ~).</p>
-        </article>
-        <article class="card">
-          <div class="ic">⚡</div>
-          <h3>دانلودر بومی HTTP و HLS</h3>
-          <p>توقف و ادامه، قطعه‌های موازی، رمزگشایی AES-128، پشتیبانی از استریم زنده، نمایش سرعت، زمان باقی‌مانده و درصد پیشرفت.</p>
-        </article>
-        <article class="card">
-          <div class="ic">🎬</div>
-          <h3>ادغام خودکار با FFmpeg</h3>
-          <p>ویدیوهای بی‌صدا با بهترین صدای موجود ادغام می‌شوند؛ خروجی MP3 یا M4A یا نگه‌داشتن صدای اصلی بدون تبدیل، همه با یک کلیک.</p>
-        </article>
-        <article class="card">
-          <div class="ic">🔒</div>
-          <h3>گاوصندوق رمزدار</h3>
-          <p>فایل‌های خصوصی را به گاوصندوق داخلی محافظت‌شده با رمز عددی (PBKDF2-HMAC-SHA256) منتقل کنید و هر زمان بازگردانید.</p>
-        </article>
-        <article class="card">
-          <div class="ic">📚</div>
-          <h3>کتابخانه و پخش آفلاین</h3>
-          <p>بندانگشتی واقعی ویدیوها، مرتب‌سازی، پخش داخلی، اشتراک‌گذاری، خروجی به گالری (اندروید) و نمایش در پوشه (دسکتاپ).</p>
-        </article>
-        <article class="card">
-          <div class="ic">🔄</div>
-          <h3>به‌روزرسانی خودکار yt-dlp</h3>
-          <p>اندروید با Python 3.12، QuickJS و FFmpeg همراه است و yt-dlp را در اولین اجرا به‌روز می‌کند؛ دسکتاپ yt-dlp و FFmpeg را خودکار نصب می‌کند.</p>
-        </article>
-        <article class="card">
-          <div class="ic">🧭</div>
-          <h3>مرورگر داخلی کامل</h3>
-          <p>شورتکات‌های سایت‌های معروف، سایت‌های اخیر، نشان‌شده‌ها، تاریخچه، حالت سایت دسکتاپ، مسدودسازی شبکه‌های تبلیغاتی و انتخاب موتور جستجو.</p>
-        </article>
-        <article class="card">
-          <div class="ic">🌍</div>
-          <h3>فارسی و انگلیسی</h3>
-          <p>رابط کامل راست‌به‌چپ فارسی و انگلیسی، انتخاب زبان در اولین اجرا، صفحهٔ معرفی و پشتیبانی، و ذخیره‌سازی همهٔ تنظیمات روی دستگاه.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="screenshots" class="alt">
-    <div class="wrap">
-      <h2>تصاویر برنامه</h2>
-      <p class="sub">طراحی الهام‌گرفته از محبوب‌ترین دانلودرهای موبایل، اما سبک‌تر، بدون تبلیغات و کاملاً عملکردی.</p>
-      <div class="shots">
-        <figure><img src="screenshots/intro-fa.png" width="720" height="1280" loading="lazy" alt="صفحهٔ معرفی و حمایت از پروژه" /><figcaption>معرفی و حمایت از پروژه</figcaption></figure>
-        <figure><img src="screenshots/home-fa.png" width="720" height="1280" loading="lazy" alt="صفحهٔ اصلی مرورگر" /><figcaption>صفحهٔ اصلی</figcaption></figure>
-        <figure><img src="screenshots/picker-fa.png" width="720" height="1280" loading="lazy" alt="لیست همهٔ کیفیت‌ها و حجم‌ها" /><figcaption>همهٔ کیفیت‌ها + حجم</figcaption></figure>
-        <figure><img src="screenshots/progress-fa.png" width="720" height="1280" loading="lazy" alt="صف دانلود و پیشرفت" /><figcaption>پیشرفت دانلود</figcaption></figure>
-        <figure><img src="screenshots/finished-fa.png" width="720" height="1280" loading="lazy" alt="کتابخانه فایل‌های دانلودشده" /><figcaption>کتابخانه</figcaption></figure>
-        <figure><img src="screenshots/settings-fa.png" width="720" height="1280" loading="lazy" alt="تنظیمات و پشتیبانی" /><figcaption>تنظیمات و پشتیبانی</figcaption></figure>
-      </div>
-    </div>
-  </section>
-
-  <section id="download">
-    <div class="wrap">
-      <h2>دانلود و نصب</h2>
-      <p class="sub">OneForAll Downloader روی اندروید، ویندوز و لینوکس اجرا می‌شود و کد آن در گیت‌هاب موجود است.</p>
-      <div class="platforms">
-        <article class="platform">
-          <h3>🤖 اندروید</h3>
-          <p>APK آمادهٔ نصب برای اندروید ۸ به بالا (arm64-v8a / x86_64). دانلودها در <code>Android/data/video.ofah.downloader/files/OneForAll Downloader</code> ذخیره می‌شوند و با یک لمس به گالری هم خروجی می‌گیرید.</p>
-          <a class="btn primary" href="https://github.com/OneForAllHub/OneForAll-Downloader/releases/download/v1.0.0/OneForAll-Downloader-1.0.0.apk" rel="noopener">دانلود APK (۱۱۹ مگابایت)</a>
-        </article>
-        <article class="platform">
-          <h3>🪟 ویندوز x64</h3>
-          <p>نسخهٔ پرتابل با رانتایم همراه: فایل ZIP را باز کنید و <code>OneForAll Downloader.exe</code> را اجرا کنید. نصب‌کنندهٔ MSI هم موجود است. ابزارهای yt-dlp و FFmpeg خودکار در <code>%APPDATA%\OneForAll Downloader\tools</code> نصب می‌شوند و دانلودها در <code>Downloads\OneForAll Downloader</code> قرار می‌گیرند.</p>
-          <a class="btn primary" href="https://github.com/OneForAllHub/OneForAll-Downloader/releases/download/v1.0.0/OneForAll-Downloader-1.0.0-windows-x64-portable.zip" rel="noopener">دانلود نسخهٔ پرتابل ZIP</a>
-          <a class="btn ghost" href="https://github.com/OneForAllHub/OneForAll-Downloader/releases/download/v1.0.0/OneForAll-Downloader-1.0.0-windows-x64.msi" rel="noopener">دانلود نصب‌کننده MSI</a>
-        </article>
-        <article class="platform">
-          <h3>🐧 لینوکس x64</h3>
-          <p>بستهٔ پرتابل با JRE 17 همراه: استخراج کنید، <code>chmod +x "OneForAll Downloader"</code> بزنید و اجرا کنید. داده‌ها در <code>~/.config/oneforall-downloader</code> و دانلودها در <code>~/Downloads/OneForAll Downloader</code> ذخیره می‌شوند. این بسته روی ویندوز آماده شده و هنوز روی لینوکس تست نشده است.</p>
-          <a class="btn primary" href="https://github.com/OneForAllHub/OneForAll-Downloader/releases/download/v1.0.0/OneForAll-Downloader-1.0.0-linux-x64.tar.gz" rel="noopener">دانلود نسخهٔ پرتابل لینوکس</a>
-          <a class="btn ghost" href="https://github.com/OneForAllHub/OneForAll-Downloader#-build-from-source--jdk-17--android-sdk-for-the-android-app" rel="noopener">راهنمای ساخت از سورس</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="support" class="alt">
-    <div class="wrap">
-      <div class="support">
-        <div>
-          <h2>از پروژه حمایت کنید ⭐</h2>
-          <p>OneForAll Downloader رایگان و متن‌باز است و با حمایت شما بهتر می‌شود. با ستاره دادن در گیت‌هاب، عضویت در کانال تلگرام و معرفی به دوستانتان از ادامهٔ توسعهٔ آن حمایت کنید.</p>
-          <div class="actions">
-            <a class="btn gold" href="https://github.com/OneForAllHub/OneForAll-Downloader/stargazers" rel="noopener">⭐ ستاره در گیت‌هاب</a>
-            <a class="btn primary" href="https://t.me/OneForAllHub" rel="noopener">📣 کانال تلگرام</a>
-            <a class="btn ghost" href="https://t.me/OneForAllHubBot" rel="noopener">💬 پشتیبانی (ربات تلگرام)</a>
+  <main id="main">
+    <!-- ============================ HERO ============================ -->
+    <section class="hero" aria-label="معرفی OneForAll Downloader">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="badge">✨ نسخهٔ ۱.۰.۰ — رایگان، متن‌باز و بدون تبلیغات</span>
+          <h1>دانلود ویدیو از <span class="grad">هر سایتی</span> که ویدیو دارد</h1>
+          <p class="lead">
+            <strong>OneForAll Downloader</strong> یک دانلودر ویدیوی همه‌کاره برای اندروید، ویندوز و لینوکس است:
+            مرورگر داخلی با شناسایی خودکار ویدیو، نمایش همهٔ کیفیت‌ها و حجم‌ها، دانلود HTTP و HLS با توقف و ادامه،
+            موتور yt-dlp و ادغام خودکار با FFmpeg.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" href="https://github.com/OneForAllHub/OneForAll-Downloader/releases/download/v1.0.0/OneForAll-Downloader-1.0.0.apk" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+              دانلود APK اندروید
+            </a>
+            <a class="btn btn-gold btn-lg" href="https://github.com/OneForAllHub/OneForAll-Downloader/stargazers" target="_blank" rel="noopener">⭐ ستاره در گیت‌هاب</a>
+            <a class="btn btn-ghost btn-lg" href="https://t.me/OneForAllHub" target="_blank" rel="noopener">کانال تلگرام</a>
+          </div>
+          <ul class="stats" aria-label="آمار و ویژگی‌های کلیدی">
+            <li><strong>+۱۸۰۰</strong><span>سایت با موتور yt-dlp</span></li>
+            <li><strong>۳</strong><span>اندروید، ویندوز، لینوکس</span></li>
+            <li><strong>۲</strong><span>فارسی RTL و انگلیسی</span></li>
+            <li><strong>MIT</strong><span>رایگان و متن‌باز</span></li>
+          </ul>
+          <div class="hero-tags" aria-label="سایت‌های پشتیبانی‌شده">
+            <span>یوتیوب</span><span>اینستاگرام</span><span>توییتر / X</span><span>دیلی‌موشن</span><span>ساندکلاد</span><span>آپارات</span><span>Archive.org</span><span>HLS / m3u8</span><span>هر صفحهٔ ویدیودار</span>
           </div>
         </div>
-        <div>
-          <div class="stat"><span class="k">گیت‌هاب:</span> <a href="https://github.com/OneForAllHub/OneForAll-Downloader" rel="noopener">github.com/OneForAllHub/OneForAll-Downloader</a></div>
-          <div class="stat"><span class="k">کانال:</span> <a href="https://t.me/OneForAllHub" rel="noopener">t.me/OneForAllHub</a></div>
-          <div class="stat"><span class="k">پشتیبانی:</span> <a href="https://t.me/OneForAllHubBot" rel="noopener">t.me/OneForAllHubBot</a></div>
-          <div class="stat"><span class="k">مجوز:</span> MIT — رایگان برای استفاده و توسعه</div>
+
+        <div class="hero-visual">
+          <div class="phone phone-back">
+            <img src="screenshots/home-fa.png" width="720" height="1280" alt="صفحهٔ اصلی OneForAll Downloader با مرورگر داخلی و شورتکات سایت‌های معروف" decoding="async" />
+          </div>
+          <div class="phone phone-front">
+            <img src="screenshots/picker-fa.png" width="720" height="1280" alt="لیست همهٔ کیفیت‌های ویدیو همراه با حجم در OneForAll Downloader" fetchpriority="high" decoding="async" />
+          </div>
+          <div class="float-card fc-1" aria-hidden="true">
+            <span class="fc-icon">🎚</span>
+            <div><strong>همهٔ کیفیت‌ها + حجم</strong><small>دقیق یا تخمینی با ~</small></div>
+          </div>
+          <div class="float-card fc-2" aria-hidden="true">
+            <span class="fc-icon">⚡</span>
+            <div><strong>توقف و ادامه</strong><small>HTTP و HLS با قطعه‌های موازی</small></div>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
 
-  <section id="faq">
-    <div class="wrap">
-      <h2>سؤالات متداول</h2>
-      <p class="sub">هر چیزی که دربارهٔ OneForAll Downloader ممکن است بپرسید.</p>
-      <details class="faq" open>
-        <summary>آیا از هر سایتی ویدیو دانلود می‌کند؟</summary>
-        <p>بله، تا جایی که ویدیو در مرورگر قابل پخش باشد. برای بیش از ۱۸۰۰ سایت شناخته‌شده از موتور yt-dlp و برای بقیهٔ سایت‌ها از Sniffer وب‌ویو (اندروید) یا اسکنر HTML (دسکتاپ) استفاده می‌کند که فایل‌های MP4، WebM، HLS (m3u8) و DASH را پیدا می‌کند. اگر استخراج خودکار ناموفق باشد، رسانه‌های شناسایی‌شده با دکمهٔ دانلود نمایش داده می‌شوند.</p>
-      </details>
-      <details class="faq">
-        <summary>چرا حجم هر کیفیت نوشته می‌شود؟ اگر سایت حجم را ندهد چه؟</summary>
-        <p>حجم دقیق از خود سایت (yt-dlp) گرفته می‌شود. اگر سایت حجم را اعلام نکند، برنامه آن را از بیتریت × مدت تخمین می‌زند یا با یک درخواست کوچک (Range) و خواندن پلی‌لیست HLS اندازه‌گیری می‌کند و با علامت «~» نشان می‌دهد تا بدانید هر کیفیت تقریباً چقدر فضا می‌گیرد.</p>
-      </details>
-      <details class="faq">
-        <summary>تفاوت «ویدیو + صدا» و «همراه با صدا» چیست؟</summary>
-        <p>در یوتیوب و بعضی سایت‌ها ویدیوهای باکیفیت بدون صدا هستند. گزینه‌های «ویدیو + صدا» به‌صورت خودکار ویدیو را با بهترین صدا ادغام می‌کنند (با FFmpeg). گزینه‌های «همراه با صدا» فایل‌های تدریجی هستند که هم ویدیو و هم صدا را در یک فایل دارند.</p>
-      </details>
-      <details class="faq">
-        <summary>آیا رایگان است؟ چطور حمایت کنم؟</summary>
-        <p>بله، کاملاً رایگان و متن‌باز (MIT). کافی است در <a href="https://github.com/OneForAllHub/OneForAll-Downloader/stargazers" rel="noopener">گیت‌هاب ستاره</a> بدهید، عضو <a href="https://t.me/OneForAllHub" rel="noopener">کانال تلگرام</a> شوید و برنامه را به دوستانتان معرفی کنید. برای گزارش مشکل یا پیشنهاد هم از <a href="https://t.me/OneForAllHubBot" rel="noopener">ربات تلگرام</a> استفاده کنید.</p>
-      </details>
-      <details class="faq">
-        <summary>فایل‌ها کجا ذخیره می‌شوند؟</summary>
-        <p>اندروید: <code>Android/data/video.ofah.downloader/files/OneForAll Downloader</code> (با امکان خروجی به گالری). ویندوز: <code>Downloads\OneForAll Downloader</code>. لینوکس: <code>~/Downloads/OneForAll Downloader</code>. گاوصندوق رمزدار هم در حافظهٔ خصوصی برنامه قرار دارد.</p>
-      </details>
-      <details class="faq">
-        <summary>آیا DRM را دور می‌زند؟</summary>
-        <p>خیر. برنامه DRM را دور نمی‌زند و سرویس‌های محافظت‌شده مثل نتفلیکس یا اسپاتیفای پشتیبانی نمی‌شوند. محتوای خصوصی یا نیازمند لاگین که سایت به ربات‌ها نمی‌دهد هم ممکن است استخراج نشود. لطفاً فقط محتوایی را دانلود کنید که اجازهٔ ذخیرهٔ آن را دارید.</p>
-      </details>
-    </div>
-  </section>
+      <div class="trust-strip">
+        <div class="container trust-inner">
+          <span>Kotlin Multiplatform</span>
+          <span>Compose Multiplatform</span>
+          <span>موتور yt-dlp</span>
+          <span>FFmpeg</span>
+          <span>Android 8+</span>
+          <span>Windows 10/11</span>
+          <span>Linux x64</span>
+        </div>
+      </div>
+    </section>
 
-  <section id="english" class="alt en" lang="en">
-    <div class="wrap">
-      <h2>OneForAll Downloader — English</h2>
-      <p class="sub">The free, open-source, all-in-one video downloader for Android, Windows &amp; Linux.</p>
-      <p><strong>Download videos from any site that has video.</strong> OneForAll Downloader combines the yt-dlp engine (1800+ sites such as YouTube, Instagram, Twitter/X, Dailymotion, SoundCloud and Archive.org) with a built-in browser sniffer for everything else — plain HTML5 videos, HLS (<code>.m3u8</code>) streams and DASH.</p>
-      <ul>
-        <li><strong>Every quality listed:</strong> all video and audio formats with codec, FPS, bitrate and size (exact when reported, <code>~</code> estimated via bitrate × duration or real Range/HLS probing).</li>
-        <li><strong>Native HTTP/HLS downloader:</strong> pause &amp; resume, parallel segments, AES-128 decryption, live streams, speed/ETA display.</li>
-        <li><strong>FFmpeg merging &amp; conversion:</strong> video-only streams merge with the best audio; convert to MP3/M4A or keep the original audio untouched.</li>
-        <li><strong>Library &amp; PIN-protected vault:</strong> thumbnails, in-app player, share, gallery export (Android), reveal in folder (desktop), PBKDF2-locked private vault.</li>
-        <li><strong>Persian &amp; English UI:</strong> full RTL Persian and English, first-run language chooser and welcome screen with project links; everything is saved on device.</li>
-        <li><strong>Self-updating tools:</strong> Android bundles Python 3.12 + QuickJS + FFmpeg and auto-updates yt-dlp; desktop auto-provisions yt-dlp + FFmpeg.</li>
-      </ul>
-      <p><a class="btn primary" href="https://github.com/OneForAllHub/OneForAll-Downloader/releases/latest" rel="noopener">Download Android APK</a>
-         <a class="btn gold" href="https://github.com/OneForAllHub/OneForAll-Downloader/stargazers" rel="noopener">⭐ Star on GitHub</a>
-         <a class="btn ghost" href="https://t.me/OneForAllHub" rel="noopener">Telegram channel</a>
-         <a class="btn ghost" href="https://t.me/OneForAllHubBot" rel="noopener">Support bot</a></p>
-      <p><small>This tool does not host or distribute content and does not bypass DRM. Respect copyright and each website's terms of use.</small></p>
-    </div>
-  </section>
-</main>
+    <!-- ============================ FEATURES ============================ -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">امکانات</span>
+          <h2>هر چیزی که برای دانلود ویدیو از وب لازم دارید</h2>
+          <p>یک برنامهٔ سبک و کامل برای اندروید، ویندوز و لینوکس: از شناسایی خودکار ویدیو در هر سایت تا انتخاب کیفیت، ادغام با FFmpeg، کتابخانه و گاوصندوق رمزدار.</p>
+        </div>
 
-<footer>
-  <div class="wrap row">
-    <div>© 2026 <strong>OneForAll Downloader</strong> — ساخته‌شده با Kotlin Multiplatform و Compose Multiplatform · MIT License</div>
-    <div>
-      <a href="https://github.com/OneForAllHub/OneForAll-Downloader" rel="noopener">GitHub</a> ·
-      <a href="https://t.me/OneForAllHub" rel="noopener">Telegram Channel</a> ·
-      <a href="https://t.me/OneForAllHubBot" rel="noopener">Support</a> ·
-      <a href="https://github.com/OneForAllHub/OneForAll-Downloader/blob/main/README.md" rel="noopener">README</a>
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon fi-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 4 5.7 4 9s-1.5 6.4-4 9c-2.5-2.6-4-5.7-4-9s1.5-6.4 4-9z"/></svg></div>
+            <h3>پشتیبانی از هر سایت ویدیودار</h3>
+            <p>موتور yt-dlp برای بیش از ۱۸۰۰ سایت معروف و شناسایی خودکار MP4، WebM، HLS (m3u8) و DASH در سایر صفحات وب. اگر استخراج خودکار ناموفق باشد، رسانه‌های شناسایی‌شده با دکمهٔ دانلود نمایش داده می‌شوند.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon fi-purple" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h2M10 12h10M4 18h7M15 18h5"/><circle cx="16" cy="6" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="13" cy="18" r="2"/></svg></div>
+            <h3>نمایش همهٔ کیفیت‌ها و حجم‌ها</h3>
+            <p>تمام گزینه‌های ویدیو و صدا با کدک، نرخ فریم، بیتریت و حجم فهرست می‌شوند. اگر سایت حجم را اعلام نکند، برنامه آن را از بیتریت × مدت یا با Probe واقعی فایل و پلی‌لیست HLS تخمین می‌زند و با علامت ~ نشان می‌دهد.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon fi-cyan" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg></div>
+            <h3>دانلودر بومی HTTP و HLS</h3>
+            <p>توقف و ادامه، قطعه‌های موازی، رمزگشایی AES-128، پشتیبانی از استریم زنده و نمایش سرعت، زمان باقی‌مانده و درصد پیشرفت؛ همه در یک دانلودر پایدار.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon fi-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M3 15h18M8 4v16M16 4v16"/></svg></div>
+            <h3>ادغام خودکار با FFmpeg</h3>
+            <p>ویدیوهای بی‌صدا با بهترین صدای موجود ادغام می‌شوند؛ خروجی MP3 یا M4A بگیرید یا صدای اصلی را بدون تغییر و بدون تبدیل نگه دارید — همه با یک کلیک.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon fi-rose" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="10" rx="2.5"/><path d="M8 10V7a4 4 0 018 0v3"/><circle cx="12" cy="15" r="1.4" fill="currentColor" stroke="none"/></svg></div>
+            <h3>گاوصندوق رمزدار</h3>
+            <p>فایل‌های خصوصی را به گاوصندوق داخلی محافظت‌شده با رمز عددی ۴ تا ۸ رقمی (PBKDF2-HMAC-SHA256) منتقل کنید و هر زمان بخواهید بازگردانید.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon fi-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5l5 2.5-5 2.5z" fill="currentColor" stroke="none"/></svg></div>
+            <h3>کتابخانه و پخش آفلاین</h3>
+            <p>بندانگشتی واقعی ویدیوها، مرتب‌سازی، پخش داخلی، اشتراک‌گذاری، خروجی به گالری در اندروید و نمایش در پوشه در دسکتاپ؛ همه چیز مرتب و در دسترس.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon fi-green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></div>
+            <h3>مرورگر داخلی کامل</h3>
+            <p>شورتکات‌های ۴ستونهٔ سایت‌های معروف، سایت‌های اخیر، نشان‌شده‌ها، تاریخچه، حالت سایت دسکتاپ، مسدودسازی شبکه‌های تبلیغاتی و انتخاب موتور جستجو (Google، Bing، DuckDuckGo).</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon fi-cyan" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 10-2.3 5.7M20 4v7h-7"/></svg></div>
+            <h3>به‌روزرسانی خودکار ابزارها</h3>
+            <p>اندروید با Python 3.12، QuickJS و FFmpeg همراه است و yt-dlp را در اولین اجرا به‌روز می‌کند (با بازگشت ایمن به نسخهٔ داخلی)؛ در دسکتاپ yt-dlp و FFmpeg خودکار نصب می‌شوند.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon fi-purple" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h9M8.5 4v2M6 6c0 4 2.5 7 6 9M11 6c0 4-2.5 7-6 9M14 20l3.5-9 3.5 9M15.3 17h4.4"/></svg></div>
+            <h3>دو زبانه با پشتیبانی کامل راست‌به‌چپ</h3>
+            <p>در اولین اجرا زبان فارسی یا انگلیسی را انتخاب می‌کنید و صفحهٔ معرفی پروژه را می‌بینید. رابط فارسی کاملاً راست‌به‌چپ است و تنظیمات، تاریخچه، نشان‌شده‌ها و صف دانلود ذخیره می‌شوند.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ HOW IT WORKS ============================ -->
+    <section class="section section-alt" id="how">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">روش کار</span>
+          <h2>دانلود ویدیو در سه قدم ساده</h2>
+          <p>بدون تنظیمات پیچیده؛ صفحه را باز کنید، کیفیت را انتخاب کنید و دانلود را شروع کنید.</p>
+        </div>
+
+        <div class="how-grid">
+          <div class="steps">
+            <article class="step reveal">
+              <div class="step-num" aria-hidden="true">01</div>
+              <div>
+                <h3>لینک را باز کنید یا به اشتراک بگذارید</h3>
+                <p>آدرس صفحه را در مرورگر داخلی باز کنید یا در اندروید لینک را از طریق Share به برنامه بفرستید. رسانه‌های صفحه (MP4، WebM، HLS/DASH) به‌صورت خودکار شناسایی می‌شوند.</p>
+              </div>
+            </article>
+            <article class="step reveal">
+              <div class="step-num" aria-hidden="true">02</div>
+              <div>
+                <h3>کیفیت و حجم را انتخاب کنید</h3>
+                <p>همهٔ فرمت‌های ویدیو و صدا با کدک، FPS، بیتریت و حجم نمایش داده می‌شوند. ویدیوهای بی‌صدا خودکار با بهترین صدا ادغام می‌شوند یا می‌توانید خروجی MP3/M4A بگیرید.</p>
+              </div>
+            </article>
+            <article class="step reveal">
+              <div class="step-num" aria-hidden="true">03</div>
+              <div>
+                <h3>دانلود، ذخیره و پخش</h3>
+                <p>پیشرفت، سرعت و زمان باقی‌مانده را ببینید و هر زمان لازم شد توقف و ادامه دهید. فایل‌ها در کتابخانه، گالری (اندروید) یا گاوصندوق رمزدار در دسترس‌اند.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="how-visual" aria-hidden="true">
+            <div class="showcase-phone sp-back">
+              <img src="screenshots/finished-fa.png" width="720" height="1280" alt="" loading="lazy" decoding="async" />
+            </div>
+            <div class="showcase-phone sp-front">
+              <img src="screenshots/progress-fa.png" width="720" height="1280" alt="" loading="lazy" decoding="async" />
+            </div>
+            <div class="how-badge"><span class="dot"></span> HTTP + HLS با توقف و ادامه</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ SUPPORTED SITES ============================ -->
+    <section class="section" id="sites">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">سایت‌های پشتیبانی‌شده</span>
+          <h2>از یوتیوب و اینستاگرام تا هر صفحهٔ ویدیودار</h2>
+          <p>بیش از ۱۸۰۰ سایت با موتور yt-dlp پشتیبانی می‌شوند و برای بقیهٔ سایت‌ها، مرورگر داخلی فایل‌های ویدیو و استریم‌ها را پیدا می‌کند.</p>
+        </div>
+
+        <div class="sites-grid">
+          <div class="site-tile reveal"><span class="site-badge sb-yt" aria-hidden="true">YT</span><div><strong>یوتیوب (YouTube)</strong><small>ویدیو و صدا با همهٔ کیفیت‌ها</small></div></div>
+          <div class="site-tile reveal"><span class="site-badge sb-ig" aria-hidden="true">IG</span><div><strong>اینستاگرام (Instagram)</strong><small>پست، ریلز و استوری عمومی</small></div></div>
+          <div class="site-tile reveal"><span class="site-badge sb-x" aria-hidden="true">X</span><div><strong>توییتر / X</strong><small>ویدیوهای توییت‌ها</small></div></div>
+          <div class="site-tile reveal"><span class="site-badge sb-dm" aria-hidden="true">DM</span><div><strong>دیلی‌موشن (Dailymotion)</strong><small>کیفیت‌های مختلف + صدا</small></div></div>
+          <div class="site-tile reveal"><span class="site-badge sb-sc" aria-hidden="true">SC</span><div><strong>ساندکلاد (SoundCloud)</strong><small>صدای اصلی + خروجی MP3</small></div></div>
+          <div class="site-tile reveal"><span class="site-badge sb-ap" aria-hidden="true">AP</span><div><strong>آپارات (Aparat)</strong><small>ویدیو و HLS ایرانی</small></div></div>
+          <div class="site-tile reveal"><span class="site-badge sb-ia" aria-hidden="true">IA</span><div><strong>Archive.org</strong><small>آرشیو عمومی ویدیو و صدا</small></div></div>
+          <div class="site-tile reveal"><span class="site-badge sb-tg" aria-hidden="true">TG</span><div><strong>تلگرام (Telegram)</strong><small>رسانه‌های عمومی کانال‌ها</small></div></div>
+          <div class="site-tile reveal"><span class="site-badge sb-pin" aria-hidden="true">Pin</span><div><strong>Pinterest</strong><small>ویدیوهای پین‌ها</small></div></div>
+          <div class="site-tile reveal"><span class="site-badge sb-rd" aria-hidden="true">R</span><div><strong>Reddit</strong><small>ویدیوهای پست‌ها</small></div></div>
+          <div class="site-tile reveal"><span class="site-badge sb-hls" aria-hidden="true">HLS</span><div><strong>استریم HLS / m3u8</strong><small>استریم‌های آنلاین و زنده</small></div></div>
+          <div class="site-tile reveal"><span class="site-badge sb-mp4" aria-hidden="true">MP4</span><div><strong>MP4 / WebM / DASH</strong><small>فایل مستقیم هر صفحهٔ وب</small></div></div>
+        </div>
+
+        <div class="site-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+          <span>پشتیبانی از سرویس‌های بالا به دسترس‌پذیری سایت و نوع محتوا بستگی دارد. محتوای محافظت‌شده با DRM (مانند نتفلیکس یا اسپاتیفای) پشتیبانی نمی‌شود و برای محتوای خصوصی یا نیازمند لاگین ممکن است استخراج انجام نشود. لطفاً فقط محتوایی را دانلود کنید که اجازهٔ ذخیرهٔ آن را دارید.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ SCREENSHOTS ============================ -->
+    <section class="section section-alt" id="screenshots">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">تصاویر برنامه</span>
+          <h2>نگاهی به داخل OneForAll Downloader</h2>
+          <p>برای دیدن تصویر در اندازهٔ بزرگ‌تر روی هر اسکرین‌شات کلیک کنید.</p>
+        </div>
+
+        <div class="shots-grid">
+          <button class="shot reveal" type="button" data-full="screenshots/home-fa.png" data-caption="صفحهٔ اصلی: مرورگر داخلی، شورتکات سایت‌ها و موتور جستجو">
+            <img src="screenshots/home-fa.png" width="720" height="1280" alt="اسکرین‌شات صفحهٔ اصلی OneForAll Downloader" loading="lazy" decoding="async" />
+            <span>مرورگر داخلی</span>
+          </button>
+          <button class="shot reveal" type="button" data-full="screenshots/picker-fa.png" data-caption="همهٔ کیفیت‌های ویدیو و صدا همراه با حجم واقعی یا تخمینی">
+            <img src="screenshots/picker-fa.png" width="720" height="1280" alt="اسکرین‌شات لیست همهٔ کیفیت‌ها و حجم‌ها" loading="lazy" decoding="async" />
+            <span>همهٔ کیفیت‌ها + حجم</span>
+          </button>
+          <button class="shot reveal" type="button" data-full="screenshots/progress-fa.png" data-caption="پیشرفت دانلود، سرعت و زمان باقی‌مانده با امکان توقف و ادامه">
+            <img src="screenshots/progress-fa.png" width="720" height="1280" alt="اسکرین‌شات پیشرفت دانلود و صف دانلودها" loading="lazy" decoding="async" />
+            <span>پیشرفت دانلود</span>
+          </button>
+          <button class="shot reveal" type="button" data-full="screenshots/finished-fa.png" data-caption="کتابخانه و فایل‌های دانلودشده با امکان پخش و اشتراک‌گذاری">
+            <img src="screenshots/finished-fa.png" width="720" height="1280" alt="اسکرین‌شات کتابخانه و فایل‌های دانلودشده" loading="lazy" decoding="async" />
+            <span>کتابخانه</span>
+          </button>
+          <button class="shot reveal" type="button" data-full="screenshots/intro-fa.png" data-caption="صفحهٔ معرفی برنامه و حمایت از پروژه در اولین اجرا">
+            <img src="screenshots/intro-fa.png" width="720" height="1280" alt="اسکرین‌شات صفحهٔ معرفی و حمایت از پروژه" loading="lazy" decoding="async" />
+            <span>معرفی و حمایت</span>
+          </button>
+          <button class="shot reveal" type="button" data-full="screenshots/settings-fa.png" data-caption="تنظیمات، انتخاب زبان، پروکسی، راهنما و پشتیبانی">
+            <img src="screenshots/settings-fa.png" width="720" height="1280" alt="اسکرین‌شات تنظیمات و پشتیبانی OneForAll Downloader" loading="lazy" decoding="async" />
+            <span>تنظیمات و پشتیبانی</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ DOWNLOAD ============================ -->
+    <section class="section" id="download">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">دانلود و نصب</span>
+          <h2>OneForAll Downloader 1.0.0 را دانلود کنید</h2>
+          <p>نسخهٔ رسمی از گیت‌هاب؛ برای اندروید ۸ به بالا، ویندوز ۱۰/۱۱ و لینوکس x64. همهٔ فایل‌ها رایگان و بدون ثبت‌نام هستند.</p>
+        </div>
+
+        <div class="download-grid">
+          <article class="platform-card featured reveal">
+            <div class="pc-top">
+              <div class="pc-icon pc-android" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div>
+              <h3>اندروید</h3>
+              <span class="pc-tag">پیشنهادی</span>
+            </div>
+            <p class="pc-desc">نسخهٔ رسمی امضاشده برای اندروید ۸ به بالا. در اولین اجرا زبان را انتخاب می‌کنید و صفحهٔ معرفی پروژه را می‌بینید؛ ابزارهای yt-dlp و FFmpeg خودکار به‌روزرسانی می‌شوند.</p>
+            <ul class="pc-list">
+              <li>فایل APK — ۱۱۹ مگابایت</li>
+              <li>معماری: arm64-v8a و x86_64</li>
+              <li>خروجی به گالری + دریافت لینک از Share</li>
+            </ul>
+            <div class="pc-actions">
+              <a class="btn btn-primary" href="https://github.com/OneForAllHub/OneForAll-Downloader/releases/download/v1.0.0/OneForAll-Downloader-1.0.0.apk" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+                دانلود APK (۱۱۹ مگابایت)
+              </a>
+              <a class="btn btn-outline" href="https://github.com/OneForAllHub/OneForAll-Downloader/releases/tag/v1.0.0" target="_blank" rel="noopener">مشاهده در گیت‌هاب</a>
+            </div>
+            <p class="pc-note">پس از نصب، اجازهٔ «نصب از منابع ناشناس» را برای مرورگر یا فایل‌منیجر فعال کنید.</p>
+          </article>
+
+          <article class="platform-card reveal">
+            <div class="pc-top">
+              <div class="pc-icon pc-windows" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.5 5.6l7-1v7h-7zM12 4.4l8.5-1.2v8.4H12zM3.5 12.6h7v7l-7-1zM12 12.6h8.5V21l-8.5-1.2z"/></svg></div>
+              <h3>ویندوز x64</h3>
+            </div>
+            <p class="pc-desc">نسخهٔ پرتابل بدون نیاز به نصب جاوا یا نصب‌کنندهٔ MSI؛ yt-dlp و FFmpeg در اولین اجرا خودکار نصب و آماده می‌شوند.</p>
+            <ul class="pc-list">
+              <li>ZIP پرتابل — ۹۶.۶ مگابایت</li>
+              <li>نصب‌کنندهٔ MSI — ۹۷.۷ مگابایت</li>
+              <li>اجرا: از حالت فشرده خارج کنید و <code>OneForAll Downloader.exe</code> را باز کنید</li>
+            </ul>
+            <div class="pc-actions">
+              <a class="btn btn-primary" href="https://github.com/OneForAllHub/OneForAll-Downloader/releases/download/v1.0.0/OneForAll-Downloader-1.0.0-windows-x64-portable.zip" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+                دانلود ZIP پرتابل
+              </a>
+              <a class="btn btn-outline" href="https://github.com/OneForAllHub/OneForAll-Downloader/releases/download/v1.0.0/OneForAll-Downloader-1.0.0-windows-x64.msi" rel="noopener">دانلود نصب‌کنندهٔ MSI</a>
+            </div>
+            <p class="pc-note">دانلودها در <code>Downloads\OneForAll Downloader</code> و داده‌ها در <code>%APPDATA%\OneForAll Downloader</code> ذخیره می‌شوند.</p>
+          </article>
+
+          <article class="platform-card reveal">
+            <div class="pc-top">
+              <div class="pc-icon pc-linux" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9l3 3-3 3M12 15h5"/></svg></div>
+              <h3>لینوکس x64</h3>
+            </div>
+            <p class="pc-desc">بستهٔ پرتابل لینوکس همراه با JRE 17؛ همان امکانات نسخهٔ دسکتاپ بدون نیاز به نصب جداگانهٔ جاوا.</p>
+            <ul class="pc-list">
+              <li>فایل tar.gz — ۱۲۱.۳ مگابایت</li>
+              <li>اجرا: <code>chmod +x "OneForAll Downloader"</code> و سپس <code>./"OneForAll Downloader"</code></li>
+              <li>داده‌ها در <code>~/.config/oneforall-downloader</code></li>
+            </ul>
+            <div class="pc-actions">
+              <a class="btn btn-primary" href="https://github.com/OneForAllHub/OneForAll-Downloader/releases/download/v1.0.0/OneForAll-Downloader-1.0.0-linux-x64.tar.gz" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+                دانلود نسخهٔ لینوکس
+              </a>
+            </div>
+            <p class="pc-note">توجه: این بسته روی ویندوز آماده و بسته‌بندی شده و هنوز روی لینوکس اجرا/تست نشده است؛ در صورت مشاهدهٔ مشکل گزارش دهید.</p>
+          </article>
+        </div>
+
+        <div class="release-bar">
+          <div class="release-meta">
+            <strong>نسخهٔ ۱.۰.۰ — انتشار رسمی در گیت‌هاب</strong>
+            <span>شامل ۴ فایل نصب: اندروید APK، ویندوز ZIP و MSI، لینوکس tar.gz • تاریخ انتشار: ۲۲ دسامبر ۲۰۲۶ • مجوز MIT</span>
+          </div>
+          <div class="release-links">
+            <a href="https://github.com/OneForAllHub/OneForAll-Downloader/releases/tag/v1.0.0" target="_blank" rel="noopener">صفحهٔ ریلیز v1.0.0 ↗</a>
+            <a href="https://github.com/OneForAllHub/OneForAll-Downloader/releases" target="_blank" rel="noopener">همهٔ نسخه‌ها</a>
+            <a href="https://github.com/OneForAllHub/OneForAll-Downloader" target="_blank" rel="noopener">سورس کد در گیت‌هاب</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ SUPPORT ============================ -->
+    <section class="section section-alt" id="support">
+      <div class="container">
+        <div class="support-card">
+          <div class="support-copy">
+            <h2>رایگان است، متن‌باز می‌ماند — با حمایت شما ❤️</h2>
+            <p>OneForAll Downloader بدون تبلیغات، بدون ثبت‌نام و با مجوز MIT منتشر شده است. اگر برایتان مفید بود، با ستاره دادن در گیت‌هاب، عضویت در کانال تلگرام و معرفی به دوستان از ادامهٔ توسعهٔ آن حمایت کنید.</p>
+            <div class="support-actions">
+              <a class="btn btn-gold btn-lg" href="https://github.com/OneForAllHub/OneForAll-Downloader/stargazers" target="_blank" rel="noopener">⭐ ستاره در گیت‌هاب</a>
+              <a class="btn btn-ghost btn-lg" href="https://t.me/OneForAllHub" target="_blank" rel="noopener">📣 کانال تلگرام</a>
+              <a class="btn btn-ghost btn-lg" href="https://t.me/OneForAllHubBot" target="_blank" rel="noopener">💬 ربات پشتیبانی</a>
+            </div>
+          </div>
+          <div class="support-links">
+            <a class="support-link" href="https://github.com/OneForAllHub/OneForAll-Downloader" target="_blank" rel="noopener">
+              <span class="sl-ic" aria-hidden="true">★</span>
+              <span class="sl-txt"><strong>مخزن گیت‌هاب</strong><small>github.com/OneForAllHub/OneForAll-Downloader</small></span>
+            </a>
+            <a class="support-link" href="https://github.com/OneForAllHub/OneForAll-Downloader/stargazers" target="_blank" rel="noopener">
+              <span class="sl-ic" aria-hidden="true">⭐</span>
+              <span class="sl-txt"><strong>حمایت با ستاره</strong><small>github.com/OneForAllHub/OneForAll-Downloader/stargazers</small></span>
+            </a>
+            <a class="support-link" href="https://t.me/OneForAllHub" target="_blank" rel="noopener">
+              <span class="sl-ic" aria-hidden="true">✈</span>
+              <span class="sl-txt"><strong>کانال تلگرام</strong><small>t.me/OneForAllHub</small></span>
+            </a>
+            <a class="support-link" href="https://t.me/OneForAllHubBot" target="_blank" rel="noopener">
+              <span class="sl-ic" aria-hidden="true">💬</span>
+              <span class="sl-txt"><strong>پشتیبانی و گزارش مشکل</strong><small>t.me/OneForAllHubBot</small></span>
+            </a>
+            <a class="support-link" href="https://oneforallhub.github.io/OneForAll-Downloader/" target="_blank" rel="noopener">
+              <span class="sl-ic" aria-hidden="true">🌐</span>
+              <span class="sl-txt"><strong>وب‌سایت رسمی</strong><small>oneforallhub.github.io/OneForAll-Downloader</small></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ FAQ ============================ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">سؤالات متداول</span>
+          <h2>هر چیزی که ممکن است بپرسید</h2>
+          <p>پاسخ پرسش‌های رایج دربارهٔ پشتیبانی سایت‌ها، کیفیت‌ها، حجم فایل‌ها، نصب و حمایت از پروژه.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>آیا OneForAll Downloader از هر سایتی ویدیو دانلود می‌کند؟</summary>
+            <p class="faq-answer">بله، تا جایی که ویدیو در مرورگر قابل پخش باشد. برای بیش از ۱۸۰۰ سایت شناخته‌شده مانند یوتیوب، اینستاگرام، توییتر/X، دیلی‌موشن، ساندکلاد، آپارات و Archive.org از موتور yt-dlp و برای بقیهٔ سایت‌ها از شناسایی خودکار MP4، WebM، HLS و DASH در مرورگر داخلی استفاده می‌کند. اگر استخراج خودکار ناموفق باشد، رسانه‌های شناسایی‌شده با دکمهٔ دانلود نمایش داده می‌شوند.</p>
+          </details>
+          <details class="faq-item">
+            <summary>آیا همهٔ کیفیت‌ها و حجم فایل‌ها نمایش داده می‌شوند؟</summary>
+            <p class="faq-answer">بله؛ همهٔ فرمت‌های ویدیو و صدا با کدک، نرخ فریم، بیتریت و حجم فهرست می‌شوند. اگر سایت حجم را اعلام نکند، برنامه آن را از بیتریت × مدت یا با Probe واقعی (درخواست Range و پلی‌لیست HLS) تخمین می‌زند و با علامت ~ نشان می‌دهد تا بدانید هر کیفیت تقریباً چقدر فضا می‌گیرد.</p>
+          </details>
+          <details class="faq-item">
+            <summary>تفاوت گزینهٔ «ویدیو + صدا» و «همراه با صدا» چیست؟</summary>
+            <p class="faq-answer">در یوتیوب و بعضی سایت‌ها کیفیت‌های بالا به‌صورت ویدیوی بی‌صدا ارائه می‌شوند. گزینه‌های «ویدیو + صدا» به‌صورت خودکار ویدیو را با بهترین صدای موجود و FFmpeg ادغام می‌کنند؛ گزینه‌های «همراه با صدا» فایل‌های تدریجی هستند که هم ویدیو و هم صدا را در یک فایل دارند.</p>
+          </details>
+          <details class="faq-item">
+            <summary>آیا OneForAll Downloader رایگان است و چطور از آن حمایت کنم؟</summary>
+            <p class="faq-answer">بله، برنامه کاملاً رایگان و متن‌باز با مجوز MIT است. می‌توانید در گیت‌هاب به مخزن <a href="https://github.com/OneForAllHub/OneForAll-Downloader/stargazers" target="_blank" rel="noopener">OneForAllHub/OneForAll-Downloader</a> ستاره بدهید، عضو <a href="https://t.me/OneForAllHub" target="_blank" rel="noopener">کانال تلگرام</a> شوید، برنامه را به دوستانتان معرفی کنید یا از طریق <a href="https://t.me/OneForAllHubBot" target="_blank" rel="noopener">ربات تلگرام</a> گزارش و پیشنهاد بفرستید.</p>
+          </details>
+          <details class="faq-item">
+            <summary>OneForAll Downloader روی چه سیستم‌هایی اجرا می‌شود؟</summary>
+            <p class="faq-answer">اندروید ۸ به بالا (arm64-v8a و x86_64)، ویندوز ۱۰ و ۱۱ نسخهٔ x64 به‌صورت پرتابل ZIP یا نصب‌کنندهٔ MSI، و لینوکس x64 به‌صورت بستهٔ پرتابل همراه با JRE 17. نسخهٔ لینوکس روی ویندوز آماده شده و هنوز روی لینوکس اجرا و تست نشده است.</p>
+          </details>
+          <details class="faq-item">
+            <summary>فایل‌های دانلودشده کجا ذخیره می‌شوند؟</summary>
+            <p class="faq-answer">در اندروید در مسیر <code>Android/data/video.ofah.downloader/files/OneForAll Downloader</code> با امکان خروجی به گالری؛ در ویندوز در <code>Downloads\OneForAll Downloader</code> و داده‌های برنامه در <code>%APPDATA%\OneForAll Downloader</code>؛ در لینوکس در <code>~/Downloads/OneForAll Downloader</code> و داده‌ها در <code>~/.config/oneforall-downloader</code>. فایل‌های گاوصندوق در حافظهٔ خصوصی برنامه نگهداری می‌شوند.</p>
+          </details>
+          <details class="faq-item">
+            <summary>آیا برنامه DRM را دور می‌زند یا از نتفلیکس و اسپاتیفای دانلود می‌کند؟</summary>
+            <p class="faq-answer">خیر. OneForAll Downloader محتوای محافظت‌شده با DRM مانند نتفلیکس یا اسپاتیفای را پشتیبانی نمی‌کند و DRM را دور نمی‌زند. محتوای خصوصی یا نیازمند لاگین که سایت به ربات‌ها نمی‌دهد نیز ممکن است قابل استخراج نباشد. لطفاً فقط محتوایی را دانلود کنید که اجازهٔ ذخیرهٔ آن را دارید.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="OneForAll Downloader">
+            <span class="brand-logo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="brand-text"><strong>OneForAll</strong><span>DOWNLOADER</span></span>
+          </a>
+          <p>دانلودر ویدیوی رایگان و متن‌باز برای اندروید، ویندوز و لینوکس؛ از هر سایتی که ویدیو دارد، با نمایش همهٔ کیفیت‌ها و حجم‌ها.</p>
+          <div class="footer-badges">
+            <a href="https://github.com/OneForAllHub/OneForAll-Downloader" target="_blank" rel="noopener">⭐ GitHub</a>
+            <a href="https://t.me/OneForAllHub" target="_blank" rel="noopener">Telegram Channel</a>
+            <a href="https://t.me/OneForAllHubBot" target="_blank" rel="noopener">Support Bot</a>
+            <a href="en/" hreflang="en" lang="en">English</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>محصول</h4>
+          <ul>
+            <li><a href="#features">ویژگی‌ها</a></li>
+            <li><a href="#how">روش کار</a></li>
+            <li><a href="#sites">سایت‌های پشتیبانی‌شده</a></li>
+            <li><a href="#screenshots">تصاویر برنامه</a></li>
+            <li><a href="#download">دانلود و نصب</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>پشتیبانی</h4>
+          <ul>
+            <li><a href="https://t.me/OneForAllHubBot" target="_blank" rel="noopener">ربات پشتیبانی تلگرام</a></li>
+            <li><a href="https://github.com/OneForAllHub/OneForAll-Downloader/issues" target="_blank" rel="noopener">گزارش مشکل در گیت‌هاب</a></li>
+            <li><a href="https://github.com/OneForAllHub/OneForAll-Downloader/blob/main/README.md" target="_blank" rel="noopener">راهنمای README</a></li>
+            <li><a href="#faq">سؤالات متداول</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>لینک‌ها</h4>
+          <ul>
+            <li><a href="https://github.com/OneForAllHub/OneForAll-Downloader/releases/tag/v1.0.0" target="_blank" rel="noopener">ریلیز v1.0.0</a></li>
+            <li><a href="https://github.com/OneForAllHub/OneForAll-Downloader/stargazers" target="_blank" rel="noopener">ستاره در گیت‌هاب</a></li>
+            <li><a href="https://t.me/OneForAllHub" target="_blank" rel="noopener">کانال تلگرام</a></li>
+            <li><a href="en/" hreflang="en" lang="en">English landing page</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© ۲۰۲۶ <strong>OneForAll Downloader</strong> — ساخته‌شده توسط OneForAllHub · مجوز MIT</div>
+        <div><a href="sitemap.xml">نقشهٔ سایت</a> · <a href="llms.txt">llms.txt</a> · <a href="en/" hreflang="en" lang="en">English</a></div>
+      </div>
+      <p class="footer-disclaimer">OneForAll Downloader یک ابزار عمومی دانلود رسانه است و محتوایی میزبانی، ایندکس یا توزیع نمی‌کند و DRM را دور نمی‌زند. مسئولیت رعایت قوانین کپی‌رایت و شرایط استفادهٔ سایت‌ها با کاربر است؛ لطفاً فقط محتوایی را دانلود کنید که اجازهٔ ذخیرهٔ آن را دارید.</p>
     </div>
-  </div>
-</footer>
+  </footer>
+
+  <dialog class="lightbox" aria-label="نمایش تصویر بزرگ">
+    <div class="lightbox-inner">
+      <button class="lb-close" type="button" aria-label="بستن">×</button>
+      <img class="lightbox-img" alt="" />
+      <div class="lightbox-caption"></div>
+    </div>
+  </dialog>
+
+  <script src="assets/site.js" defer></script>
 </body>
 </html>

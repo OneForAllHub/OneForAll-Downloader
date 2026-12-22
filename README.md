@@ -14,7 +14,7 @@
 [![Telegram support](https://img.shields.io/badge/Support-@OneForAllHubBot-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/OneForAllHubBot)
 [![Website](https://img.shields.io/badge/Website-OneForAllHub.github.io-067EFF?style=flat-square&logo=githubpages&logoColor=white)](https://oneforallhub.github.io/OneForAll-Downloader/)
 
-🌐 **Landing page / صفحهٔ معرفی:** <https://oneforallhub.github.io/OneForAll-Downloader/>
+🌐 **Landing page / صفحهٔ معرفی:** <https://oneforallhub.github.io/OneForAll-Downloader/> · **English:** <https://oneforallhub.github.io/OneForAll-Downloader/en/>
 
 <p align="center">
   <img src="docs/screenshots/intro-fa.png" width="220" alt="OneForAll Downloader intro" />

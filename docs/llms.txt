@@ -1,0 +1,27 @@
+# OneForAll Downloader
+
+> OneForAll Downloader is a free, open-source (MIT) video downloader for Android, Windows and Linux. It downloads videos from any site that has video — YouTube, Instagram, Twitter/X, Dailymotion, SoundCloud, Aparat, Archive.org and ordinary web pages with MP4, WebM, HLS (m3u8) or DASH media. Every video and audio quality is listed with its size (exact or estimated). The app combines a built-in browser with automatic media detection, yt-dlp, FFmpeg merging and a PIN-protected private vault. Fully bilingual: Persian (RTL) and English.
+
+## Key pages
+- [Persian landing page](https://oneforallhub.github.io/OneForAll-Downloader/): معرفی برنامه، امکانات، تصاویر، دانلود و سؤالات متداول
+- [English landing page](https://oneforallhub.github.io/OneForAll-Downloader/en/): features, screenshots, downloads, FAQ
+- [GitHub repository](https://github.com/OneForAllHub/OneForAll-Downloader): source code, issues, README (Persian + English)
+- [Latest release](https://github.com/OneForAllHub/OneForAll-Downloader/releases/tag/v1.0.0): APK, Windows portable ZIP, Windows MSI, Linux portable tar.gz
+
+## Downloads (v1.0.0)
+- Android 8.0+ APK: https://github.com/OneForAllHub/OneForAll-Downloader/releases/download/v1.0.0/OneForAll-Downloader-1.0.0.apk
+- Windows x64 portable ZIP: https://github.com/OneForAllHub/OneForAll-Downloader/releases/download/v1.0.0/OneForAll-Downloader-1.0.0-windows-x64-portable.zip
+- Windows x64 MSI installer: https://github.com/OneForAllHub/OneForAll-Downloader/releases/download/v1.0.0/OneForAll-Downloader-1.0.0-windows-x64.msi
+- Linux x64 portable tar.gz: https://github.com/OneForAllHub/OneForAll-Downloader/releases/download/v1.0.0/OneForAll-Downloader-1.0.0-linux-x64.tar.gz
+
+## Support the project
+- ⭐ Star on GitHub: https://github.com/OneForAllHub/OneForAll-Downloader/stargazers
+- 📣 Telegram channel: https://t.me/OneForAllHub
+- 💬 Support bot: https://t.me/OneForAllHubBot
+- 🌐 Website: https://oneforallhub.github.io/OneForAll-Downloader/
+
+## Notes
+- Supported sites: yt-dlp supports 1800+ sites; a built-in sniffer detects MP4/WebM/HLS/DASH media on other websites.
+- DRM-protected services (e.g. Netflix, Spotify) are not supported. Private or login-walled content may not be extractable.
+- Data folders: Android `Android/data/video.ofah.downloader/files/OneForAll Downloader`; Windows `%APPDATA%\OneForAll Downloader` and `Downloads\OneForAll Downloader`; Linux `~/.config/oneforall-downloader` and `~/Downloads/OneForAll Downloader`.
+- License: MIT. Tech stack: Kotlin Multiplatform, Compose Multiplatform, OkHttp, yt-dlp, FFmpeg.

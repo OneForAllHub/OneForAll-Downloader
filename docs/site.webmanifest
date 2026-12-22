@@ -1,0 +1,14 @@
+{
+  "name": "OneForAll Downloader",
+  "short_name": "OneForAll",
+  "description": "Free & open-source video downloader for Android, Windows and Linux.",
+  "start_url": "/OneForAll-Downloader/",
+  "scope": "/OneForAll-Downloader/",
+  "display": "standalone",
+  "background_color": "#06142e",
+  "theme_color": "#067eff",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
